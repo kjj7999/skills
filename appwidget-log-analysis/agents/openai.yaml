@@ -1,0 +1,4 @@
+interface:
+  display_name: "AppWidget Log Analysis"
+  short_description: "Analyze large Android log files with local stdlib scripts."
+  default_prompt: "Analyze this large Android log file without loading the whole file into context."
